@@ -54,3 +54,8 @@ Install via Settings > Plugins > gear > Install Plugin from Disk. Restart IDEA, 
 ## Color settings
 
 Choose a fixed Chocobo color, or select `random` to pick a color independently for each progress bar. The chosen color stays fixed during that progress bar animation. The previous numeric seed setting has been removed from the UI.
+
+
+## Author
+
+Created by [Guillaume Barranco — Portfolio](https://gbarranco.gitlab.io/cv/).
